@@ -5,7 +5,7 @@
   const SB_URL='https://eavpilslfzesvtpypvkj.supabase.co';
   const SB_KEY='sb_publishable_6nuNsjvbGJJPbDQE4mXFvg_d4ZMGt5x';
   // Hidden sign-in addresses: employee 1042 signs in as 1042-0@<this>. No mail is ever sent.
-  const SIGNIN_DOMAIN='staff-hub.invalid'; // .invalid can never receive mail
+  const SIGNIN_DOMAIN='minion-labs.github.io'; // a real web address with no mail server, so nothing is ever delivered
 
   // Downloads (PDF report, backups, CSV) save straight to the device
   if(!window.claude){
