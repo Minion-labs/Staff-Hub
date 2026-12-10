@@ -2,7 +2,7 @@
 
 Sales incentive and leave hub for the showrooms.
 
-- **Live site:** https://minion-labs.github.io/staff-hub/
+- **Live site:** https://minion-labs.github.io/Staff-Hub/
 - **Data and sign-in:** Supabase. Every table is protected by access rules (Row Level Security), so the page only ever receives what the signed-in person's role allows.
 
 ## Files
